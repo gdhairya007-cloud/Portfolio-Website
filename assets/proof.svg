@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210" fill="none">
+  <defs>
+    <linearGradient id="orb" x2=".65" y2="1"><stop stop-color="#adf3ff"/><stop offset=".5" stop-color="#488aff"/><stop offset="1" stop-color="#1644f2"/></linearGradient>
+    <g id="pair">
+      <rect x="-79" y="-48" width="158" height="96" rx="48" fill="#2779fd" fill-opacity=".26" stroke="#a9e1ff" stroke-width="1.5" stroke-dasharray="5 5"/>
+      <path d="M-34 0H34" stroke="#fff" stroke-width="3"/>
+      <circle cx="-34" r="27" fill="url(#orb)"/><circle cx="34" r="27" fill="url(#orb)"/>
+    </g>
+  </defs>
+  <g transform="translate(122 91) rotate(-32)">
+    <use href="#pair"/>
+    <path d="M-39-5l6-5v20m-6 0h12M27-5c1-8 14-8 14-1 0 6-11 9-14 16h14" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(278 119) rotate(-32)">
+    <use href="#pair"/>
+    <path d="M-41-9h13l-8 8c11-1 11 13 1 12q-5 0-7-4m80 4v-22L26 4h17" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+  <path d="M78 193 296 12" stroke="#76acff" stroke-opacity=".5"/>
+</svg>

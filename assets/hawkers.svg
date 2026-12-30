@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <linearGradient id="awning" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#69d8ff"/><stop offset="1" stop-color="#0656f6"/></linearGradient>
+    <path id="spark" d="M0-12Q1-1 11 0Q1 1 0 12Q-1 1-11 0Q-1-1 0-12" fill="#d4f3ff"/>
+  </defs>
+  <circle cx="200" cy="108" r="91" fill="#1660e7"/>
+  <g stroke="#a7d7ff">
+    <path d="M119 74h162v109H119z" fill="#082562"/>
+    <path d="M130 78h140v63H130z" fill="#071a40"/>
+    <path d="M111 143h178v10H111z" fill="#3e99fa"/>
+    <path d="M119 153h162v30H119z" fill="#1651c8"/>
+    <path d="M129 161h43m-43 9h25m-50 12h192"/>
+    <path d="M130 38h140l28 37H102z" fill="url(#awning)"/>
+    <path d="M102 75q0 28 28 12 14 11 28 0 14 11 28 0 14 11 28 0 14 11 28 0 14 11 28 0 28 16 28-12Z" fill="#0a459f"/>
+    <path d="M150 38l-20 37v12q14 11 28 0V75l12-37zm40 0-4 37v12q14 11 28 0V75l-4-37zm40 0 12 37v12q14 11 28 0V75l-20-37z" fill="#d3f0ff"/>
+    <path d="M102 75h196M168 125h64q-8 18-32 18t-32-18Z" fill="#428fff"/>
+    <path d="M183 118c8-8-7-11 0-16m15 16c9-10-8-11 0-19m15 19 26-25m-20 26 27-20" stroke="#fff"/>
+    <path d="M232 162h39m-39 7h39m-39 7h39" stroke="#79beff"/>
+  </g>
+  <use href="#spark" x="90" y="39"/><use href="#spark" x="313" y="120"/>
+</svg>

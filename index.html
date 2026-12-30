@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070b14">
+  <title>Dhairya Gupta — Personal portfolio</title>
+  <meta name="description" content="Dhairya Gupta holds the Science and Technology Undergraduate Scholarship at SMU and is pursuing a double degree in Computer Science and Business Management.">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="preload" href="assets/fonts/barlowcondensed-800.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    try { if (localStorage.getItem('portfolio-theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch {}
+  </script>
+  <script src="profile.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="skills.js" defer></script>
+</head>
+<body>
+  <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="star" viewBox="0 0 40 40"><path stroke="none" fill="currentColor" d="M20 0C22 16 24 18 40 20 24 22 22 24 20 40 18 24 16 22 0 20 16 18 18 16 20 0Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20.8 13.2A9 9 0 0 1 10.8 3 9.1 9.1 0 1 0 20.8 13.2Z"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
+    <symbol id="in" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M3 8h4v13H3zM5 2a2.2 2.2 0 1 0 0 4.4A2.2 2.2 0 0 0 5 2Zm5 6h3.8v1.8h.1a4.3 4.3 0 0 1 4-2.1c4 0 4.6 2.6 4.6 6V21h-4v-6.5c0-1.6-.1-3.2-2.2-3.2-2.2 0-2.3 1.8-2.3 3.2V21h-4Z"/>
+    </symbol>
+    <symbol id="gh" viewBox="0 0 24 24">
+      <path d="M9 22v-3c-4.5 1.4-4.5-2.5-6.5-3m13 6v-3.8a3.5 3.5 0 0 0-1-2.5c3.3-.4 6.5-1.5 6.5-7a5.2 5.2 0 0 0-1.6-3.8A4.7 4.7 0 0 0 19.2 1S17.9.7 15 2.5a13 13 0 0 0-6 0C6.1.7 4.8 1 4.8 1a4.7 4.7 0 0 0-.2 3.9A5.2 5.2 0 0 0 3 8.7c0 5.5 3.2 6.6 6.5 7A3.4 3.4 0 0 0 9 18.2V19"/>
+    </symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a class="brand" href="#home" aria-label="Home"><img src="assets/mark.svg" alt="" width="46" height="37"></a>
+    <nav id="nav" aria-label="Main navigation">
+      <a href="#home" aria-current="location">Home</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="tools">
+      <a class="round" id="linkedin" aria-label="LinkedIn profile" target="_blank" rel="noopener noreferrer"><svg><use href="#in"/></svg></a>
+      <a class="round" id="github" aria-label="GitHub profile" target="_blank" rel="noopener noreferrer"><svg><use href="#gh"/></svg></a>
+      <button class="round" id="theme" aria-label="Switch to light mode"><svg><use href="#sun"/></svg></button>
+      <button class="round" id="toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg><use href="#menu"/></svg></button>
+    </div>
+  </header>
+  <main id="main">
+    <section id="home" class="hero" aria-labelledby="title">
+      <div class="sky" aria-hidden="true"></div>
+      <div class="hero-content wrap">
+        <div class="portrait">
+          <img class="art" src="assets/dhairya.webp" alt="Dhairya Gupta wearing sunglasses" width="1122" height="1402" fetchpriority="high">
+          <svg class="orbit" aria-hidden="true" viewBox="0 0 600 700" fill="none">
+            <path d="M478 182C615 128 615 184 526 261C417 370 61 540 9 504C-19 483 25 433 83 394" stroke="currentColor" stroke-width="1.1"/>
+            <circle cx="552" cy="231" r="6" fill="var(--accent)"/>
+            <circle cx="65" cy="505" r="4" fill="currentColor"/>
+            <use href="#star" x="465" y="70" width="47" height="47"/>
+            <use href="#star" x="506" y="56" width="17" height="17" color="var(--accent)"/>
+            <use href="#star" x="38" y="161" width="27" height="27"/>
+            <use href="#star" x="518" y="417" width="23" height="23"/>
+          </svg>
+        </div>
+        <div class="intro">
+          <div class="eyebrow">Applied AI · FinTech · Software Engineering</div>
+          <h1 id="title"><span id="first">Dhairya</span><br><em id="name">Gupta</em></h1>
+          <div id="bio"></div>
+          <div class="actions">
+            <a class="btn primary" href="#projects">View projects <svg class="down"><use href="#arrow"/></svg></a>
+            <a class="btn" href="#contact">Get in touch <svg class="out"><use href="#arrow"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <a class="scroll" href="#achievements"><span class="mouse"></span>Scroll to explore</a>
+    </section>
+    <div class="sections wrap">
+      <section id="achievements" aria-labelledby="ach-title">
+        <div class="eyebrow">Milestones</div>
+        <h2 id="ach-title">Achievements<em>.</em></h2>
+        <dl class="highlights"></dl>
+        <div class="entries"></div>
+      </section>
+      <section id="experience" aria-labelledby="exp-title">
+        <div class="eyebrow">My journey</div>
+        <h2 id="exp-title">Experience<em>.</em></h2>
+        <div class="switcher" role="group" aria-label="Journey">
+          <button aria-pressed="true" aria-controls="roles">Work &amp; leadership</button>
+          <button aria-pressed="false" aria-controls="education">Education</button>
+        </div>
+        <div id="education" hidden></div>
+        <div class="entries" id="roles"></div>
+      </section>
+      <section id="projects" aria-labelledby="projects-title">
+        <div class="eyebrow">Selected work</div>
+        <h2 id="projects-title">Projects<em>.</em></h2>
+        <div class="projects"></div>
+        <div class="eyebrow more-heading">More work &amp; case studies</div>
+        <div class="cases"></div>
+      </section>
+      <section id="skills" aria-labelledby="skills-title">
+        <div class="eyebrow">Toolkit</div>
+        <div class="skills-heading">
+          <h2 id="skills-title">Skills<em>.</em></h2>
+          <div class="skill-view" role="group" aria-label="Skill display" hidden>
+            <button aria-pressed="true" aria-controls="playground">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="5" cy="15" r="2.5"/><circle cx="12" cy="5" r="2.5"/><circle cx="19" cy="16" r="2.5"/><path d="m6.5 13 4-6m3 0 4 7m-10 1 9 .7"/></svg>
+              Playground
+            </button>
+            <button aria-pressed="false" aria-controls="skill-list">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.2M3 12h.2M3 19h.2"/></svg>
+              List
+            </button>
+          </div>
+        </div>
+        <div class="skill-groups" id="skill-list"></div>
+        <div id="playground" hidden>
+          <div class="skill-tabs" role="group" aria-label="Skill categories"></div>
+          <div class="skill-console">
+            <div class="skill-field" role="group" aria-label="Interactive skills" aria-describedby="skill-hint">
+              <svg class="constellation" aria-hidden="true"></svg>
+              <div class="stars" aria-hidden="true"></div>
+              <div class="skill-nodes"></div>
+            </div>
+            <div class="skill-controls">
+              <span id="skill-hint">Tap or fling to light up.</span>
+              <output id="score" aria-live="polite"></output>
+              <div class="skill-tools">
+                <button id="pulse"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12h5l3-8 4 16 3-8h5"/></svg>Pulse</button>
+                <button id="float" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.5"/><ellipse cx="12" cy="12" rx="11.5" ry="3" transform="rotate(-34 12 12)"/></svg>Zero-G</button>
+                <button id="reset-skills" aria-label="Reset current skill group" title="Reset current group"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 2 7M4 4v7h7"/></svg></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="contact" aria-labelledby="contact-title">
+        <div>
+          <div class="eyebrow">Contact</div>
+          <h2 id="contact-title">Get in <em>touch.</em></h2>
+        </div>
+        <div class="links"></div>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap"><span id="credit"></span><a href="#home">Back to top <svg class="up"><use href="#arrow"/></svg></a></footer>
+  <dialog id="detail" aria-labelledby="detail-title">
+    <button class="round close" aria-label="Close details"><svg><use href="#plus"/></svg></button>
+    <div class="detail-body"></div>
+  </dialog>
+</body>
+</html>
